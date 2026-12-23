@@ -1,19 +1,21 @@
 {
   "status": "STALE",
-  "checkedAtKst": "2026-12-22 12:28:40 KST",
-  "expectedCompletedTradeDate": "20261221",
+  "checkedAtKst": "2026-12-23 10:58:31 KST",
+  "expectedCompletedTradeDate": "20261222",
   "scanTradeDate": "20261218",
   "scanStatus": "PASS",
   "scanGeneratedAtKst": "2026-12-18T23:18:06.792449+09:00",
   "methodologyVersion": "YBM_SWING_V2_2026-09-29_STRUCTURE_ROLE_CONTINUATION",
   "referenceConsensusCount": 3,
   "referenceDates": {
-    "005930": "20261221",
-    "000660": "20261221",
-    "035420": "20261221"
+    "005930": "20261222",
+    "000660": "20261222",
+    "035420": "20261222"
   },
   "reasons": [
     "SCAN_TRADE_DATE_STALE"
   ],
-  "phase": "FINAL"
+  "phase": "PRECHECK",
+  "repairDispatched": true,
+  "repairWorkflow": "longterm-scan.yml"
 }
