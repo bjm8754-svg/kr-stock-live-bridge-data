@@ -1,6 +1,6 @@
 {
   "status": "STALE",
-  "checkedAtKst": "2026-12-24 11:16:45 KST",
+  "checkedAtKst": "2026-12-24 11:53:47 KST",
   "expectedCompletedTradeDate": "20261223",
   "scanTradeDate": "20261218",
   "scanStatus": "PASS",
@@ -15,7 +15,5 @@
   "reasons": [
     "SCAN_TRADE_DATE_STALE"
   ],
-  "phase": "PRECHECK",
-  "repairDispatched": true,
-  "repairWorkflow": "longterm-scan.yml"
+  "phase": "FINAL"
 }
